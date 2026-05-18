@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "23kqjym6i",
+    "name": "anshusharma",
+    "email": "anshusharma21aaj@gmail.com",
+    "status": "Qualified",
+    "source": "Website",
+    "createdAt": "2026-05-18T13:41:30.919Z"
+  },
+  {
+    "_id": "8jigkoafv",
+    "name": "ankit singh",
+    "email": "ankitsingh@gmail.com",
+    "status": "Contacted",
+    "source": "Instagram",
+    "createdAt": "2026-05-18T13:42:57.089Z"
+  }
+]

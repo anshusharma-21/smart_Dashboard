@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "hoghf0uc0",
+    "email": "anshusharma21aaj@gmail.com",
+    "password": "$2b$10$XDiK7H3b0S1zAz2zF1puD.YTiWKBmOTf9HQqP4R17nPT7scXem8pa",
+    "role": "Admin"
+  },
+  {
+    "_id": "xh9pqf2ex",
+    "email": "anshukumari25@navgurukul.org",
+    "password": "$2b$10$7DigTXZGfHkxE6fH6YcGa.RiGdCGTMrQMrKn0gpan22cFkI5g3as6",
+    "role": "Sales"
+  }
+]
